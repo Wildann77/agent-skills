@@ -1,0 +1,14 @@
+# Secret & Security Protocol (GEMINI.md Git Guard)
+.env
+.env.*
+!.env.example
+
+# Generated Research Outputs
+outputs/
+*.csv
+*.bib
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class

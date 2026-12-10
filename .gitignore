@@ -1,0 +1,20 @@
+# Secrets & environment variables
+.env
+.env.*
+!.env.example
+
+# Generated research outputs
+outputs/
+*.csv
+*.bib
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# OS & editor junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
